@@ -1,0 +1,41 @@
+.stmp-relay-settings .inline-drawer-content {
+  display: grid;
+  gap: 12px;
+}
+
+.stmp-relay-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.stmp-relay-field {
+  display: grid;
+  gap: 6px;
+}
+
+.stmp-relay-field span,
+.stmp-relay-label {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.stmp-relay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.stmp-relay-status {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--SmartThemeBorderColor, #6b7280) 40%, transparent);
+  border-radius: 10px;
+}
+
+.stmp-relay-status-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,16 @@
+{
+  "display_name": "ST Multiplayer Relay",
+  "loading_order": 15,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "MaksSh",
+  "version": "0.1.0",
+  "homePage": "https://t.me/btwiusesillytavern",
+  "auto_update": false,
+  "hooks": {
+    "activate": "onActivate"
+  }
+}

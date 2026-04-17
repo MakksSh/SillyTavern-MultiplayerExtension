@@ -1,0 +1,33 @@
+<div class="stmp-relay-settings">
+  <div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+      <b>{{title}}</b>
+      <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+      <div class="stmp-relay-grid">
+        <label class="stmp-relay-field">
+          <span>Relay WS URL</span>
+          <input id="stmp-relay-url" class="text_pole" type="text" value="{{relayUrl}}" placeholder="ws://localhost:3000/ws?role=host&roomId=...&hostPairKey=...">
+        </label>
+
+        <div class="stmp-relay-actions">
+          <button id="stmp-relay-connect" class="menu_button" type="button">Connect</button>
+          <button id="stmp-relay-disconnect" class="menu_button" type="button">Disconnect</button>
+          <button id="stmp-relay-reset" class="menu_button" type="button">Reset</button>
+        </div>
+
+        <div class="stmp-relay-status">
+          <div class="stmp-relay-status-line">
+            <span class="stmp-relay-label">Status</span>
+            <span id="stmp-relay-status">Idle</span>
+          </div>
+          <div class="stmp-relay-status-line">
+            <span class="stmp-relay-label">Last event</span>
+            <span id="stmp-relay-last-event">Extension loaded</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
